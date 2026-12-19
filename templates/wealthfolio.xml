@@ -64,12 +64,12 @@ Back up the entire `/mnt/user/appdata/wealthfolio` folder (it holds the SQLite d
 ### Documentation
 
 Full Unraid self-hosting guide: https://wealthfolio.app/docs/guide/self-hosting/unraid</Description>
-  <Screenshot>https://assets.wealthfolio.app/images/landing/hero-light-v3.png</Screenshot>
-  <Screenshot>https://assets.wealthfolio.app/images/landing/performance-dashboard.webp</Screenshot>
-  <Screenshot>https://assets.wealthfolio.app/images/landing/investment-tracking.webp</Screenshot>
-  <Screenshot>https://assets.wealthfolio.app/images/landing/net-worth.webp</Screenshot>
-  <Screenshot>https://assets.wealthfolio.app/images/landing/portfolio-insights.webp</Screenshot>
-  <Screenshot>https://assets.wealthfolio.app/images/landing/account-page.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/wealthfolio/wealthfolio-unraid/main/images/shared-hero-light-v3-photo.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/wealthfolio/wealthfolio-unraid/main/images/shared-performance-dashboard-photo.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/wealthfolio/wealthfolio-unraid/main/images/shared-investment-tracking-photo.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/wealthfolio/wealthfolio-unraid/main/images/shared-net-worth-photo.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/wealthfolio/wealthfolio-unraid/main/images/shared-portfolio-insights-photo.webp</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/wealthfolio/wealthfolio-unraid/main/images/wealthfolio-screenshot.webp</Screenshot>
   <Config Name="WebUI Port" Target="8088" Default="8088" Mode="tcp" Description="Host port to expose. Change if 8088 clashes with another container." Type="Port" Display="always" Required="true" Mask="false">8088</Config>
   <Config Name="Appdata" Target="/data" Default="/mnt/user/appdata/wealthfolio" Mode="rw" Description="Holds the SQLite database (wealthfolio.db) and the encrypted secrets file. BACK THIS UP." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/wealthfolio</Config>
   <Config Name="WF_SECRET_KEY" Target="WF_SECRET_KEY" Default="" Mode="" Description="REQUIRED. 32-byte key used to encrypt secrets at rest and sign session tokens. Generate ONCE with: openssl rand -base64 32 -- then save it somewhere safe. Losing it means losing all stored API keys and broker credentials." Type="Variable" Display="always" Required="true" Mask="true"/>
